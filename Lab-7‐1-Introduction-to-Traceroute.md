@@ -1,1 +1,1 @@
-I really enjoyed doing this lab, basically this lab is walkthrough how traceroute works using Wireshark. 
+I really enjoyed doing this lab, basically this lab is walkthrough how traceroute works using Wireshark. We start off by pinging an IP address and before you enter of the line command have Wireshark capture traffics and then proceed to run the ping. After, in the filter of Wireshark input ICMP and then from there analyze the traffic captured and answer the lab questions. I didn't run into any difficulties while doing this lab. 
